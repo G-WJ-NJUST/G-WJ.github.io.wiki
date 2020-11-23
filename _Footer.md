@@ -1,1 +1,1 @@
-Today is rainy and cold.But I am much happier.Beacuse I come back home.As long as I at home,I feel peaceful and happiness.I like the time stay with  
+Today is rainy and cold.But I am much happier.Beacuse I come back home.As long as I at home,I feel peaceful and happiness.I like the time stay with my family.In my opinion,it is much more important to accompany with your dear family.Time is the best way which can
